@@ -114,11 +114,11 @@ Korean government (Ministry of Science and ICT) (Project No. 02-26-91-0330).
 ```bibtex
 @inproceedings{park2026glint,
   title     = {{GLINT}: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations},
-  author    = {Park, Jonggwon and Lee, Seongeun and Park, Junhyun and
-               Yun, Hannah and Kim, Hyunwoong and Jeong, Sohyun and
-               Kang, Hyewon and Yoon, Byungmu and Choi, Kyoyun},
+  author    = {Jonggwon Park and Seongeun Lee and Junhyun Park and
+               Hannah Yun and Hyunwoong Kim and Sohyun Jeong and
+               Hyewon Kang and Byungmu Yoon and Kyoyun Choi},
   booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
   year      = {2026},
-  url       = {https://arxiv.org/abs/2606.03180}
+  url       = {https://openreview.net/forum?id=GLHgQkefOp}
 }
 ```
